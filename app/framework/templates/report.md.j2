@@ -1,0 +1,20 @@
+# {{ title }}
+
+**Date:** {{ date }}
+**Type:** Professional Report
+
+## Executive Summary
+{{ summary }}
+
+## Key Findings
+{% for finding in findings %}
+- {{ finding }}
+{% endfor %}
+
+## Detailed Analysis
+{{ content }}
+
+## Sources
+{% for source in sources %}
+- {{ source }}
+{% endfor %}

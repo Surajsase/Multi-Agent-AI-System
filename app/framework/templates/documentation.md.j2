@@ -1,0 +1,19 @@
+# Documentation: {{ title }}
+
+*Last Updated: {{ date }}*
+
+## Abstract
+{{ summary }}
+
+## Specifications
+{{ content }}
+
+## Reference Facts
+{% for finding in findings %}
+- {{ finding }}
+{% endfor %}
+
+## Links
+{% for source in sources %}
+- {{ source }}
+{% endfor %}

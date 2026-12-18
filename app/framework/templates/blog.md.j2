@@ -1,0 +1,15 @@
+# {{ title }}
+
+*Published on: {{ date }}*
+
+{{ summary }}
+
+---
+
+{{ content }}
+
+---
+**References:**
+{% for source in sources %}
+- {{ source }}
+{% endfor %}
